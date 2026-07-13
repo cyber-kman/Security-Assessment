@@ -1,0 +1,1 @@
+This Security Assessment evaluates the confidentiality, integrity, and availability risks associated with ACME Cloud Corp’s migration of its legacy Java application into AWS. The assessment identifies threats, vulnerabilities, and mitigations needed to secure the cloud environment while supporting DevOps automation and Agile delivery practices.
